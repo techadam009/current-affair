@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Current Affairs — Daily Brief</title>
+  <meta name="description" content="Minimal, focused landing page with today's top world current affairs." />
+  <style>
+    :root{--bg:#0f1724;--card:#0b1220;--muted:#9aa4b2;--accent:#7dd3fc}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;color:#e6eef6;background:linear-gradient(180deg,#071028 0%, #0d1b2a 100%);-webkit-font-smoothing:antialiased}
+    .container{max-width:980px;margin:48px auto;padding:28px}
+    header{display:flex;align-items:center;gap:16px}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#012;box-shadow:0 6px 20px rgba(13,56,96,.45)}
+    h1{font-size:1.6rem;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 18px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    @media(max-width:780px){.grid{grid-template-columns:1fr}}
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;overflow:hidden;box-shadow:0 4px 30px rgba(2,6,23,.6);display:flex;flex-direction:column}
+    .card img{width:100%;height:180px;object-fit:cover;display:block}
+    .card .content{padding:14px}
+    .meta{font-size:12px;color:var(--muted);margin-bottom:8px}
+    .title{font-size:1rem;margin:0 0 8px}
+    .desc{font-size:0.92rem;color:#d7e6f7;line-height:1.35;margin:0}
+    footer{margin-top:22px;color:var(--muted);font-size:13px;text-align:center}
+    .small{font-size:12px;color:var(--muted)}
+    .btn{display:inline-block;padding:8px 12px;border-radius:10px;background:transparent;color:var(--accent);border:1px solid rgba(125,211,252,0.18);text-decoration:none;font-weight:600}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">WC</div>
+      <div>
+        <h1>World Current Affairs</h1>
+        <p class="lead">A minimalist daily snapshot — curated, concise, and image-backed. Updated: <time id="today"></time></p>
+      </div>
+    </header>
+
+    <main>
+      <section class="grid" id="stories">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="https://i.ibb.co/R4jyVqZB/Image-1.jpg" alt="Kyiv skyline">
+          <div class="content">
+            <div class="meta">Europe — Security</div>
+            <h3 class="title">Major drone and missile attack hits Ukraine</h3>
+            <p class="desc">A large-scale aerial assault targeted multiple Ukrainian regions, aggravating air-defence strains and causing civilian casualties and damage.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://i.ibb.co/v6CRcyH4/image-2.webp" alt="Gaza rubble">
+          <div class="content">
+            <div class="meta">Middle East — Conflict</div>
+            <h3 class="title">Escalation in Gaza amid diplomatic efforts</h3>
+            <p class="desc">Intense bombardment and ground operations continue in Gaza even as world leaders press for ceasefire talks at the UN General Assembly.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://i.ibb.co/VWdnmMYb/image-3.jpg" alt="UN General Assembly">
+          <div class="content">
+            <div class="meta">Diplomacy — United Nations</div>
+            <h3 class="title">UN General Assembly 2025: leaders debate global crises</h3>
+            <p class="desc">Heads of state assembled in New York to address conflicts, climate, and global cooperation during this year’s General Debate.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="https://i.ibb.co/MDz5574b/image-4.jpg" alt="Climate summit">
+          <div class="content">
+            <div class="meta">Environment — Climate</div>
+            <h3 class="title">UN climate summit spotlights urgent action</h3>
+            <p class="desc">World leaders and activists urged bolder national commitments ahead of COP30, calling for accelerated emissions reductions and adaptation finance.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card">
+          <img src="https://i.ibb.co/VpCDMKnw/image-5.png" alt="Stock market charts">
+          <div class="content">
+            <div class="meta">Markets — Economy</div>
+            <h3 class="title">Global markets react to AI optimism and policy shifts</h3>
+            <p class="desc">Equities showed strong flows into AI-related sectors while investors weighed central bank signals and geopolitical risks.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card">
+          <img src="https://i.ibb.co/BVCyLDzG/image-6.png" alt="AI concept">
+          <div class="content">
+            <div class="meta">Tech — AI</div>
+            <h3 class="title">Major AI tools gain governmental approvals</h3>
+            <p class="desc">Some commercial AI models have been added to government procurement lists, accelerating public sector adoption amid regulatory debate.</p>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="card">
+          <img src="https://i.ibb.co/99L0N0fr/image-7.jpg" alt="European tech">
+          <div class="content">
+            <div class="meta">Policy — Regulation</div>
+            <h3 class="title">Tech firms and EU clash over digital rule implementation</h3>
+            <p class="desc">Major technology companies are pressing EU regulators over the impact of new digital rules on product features and market access.</p>
+          </div>
+        </article>
+
+      </section>
+
+      <footer>
+        <div class="small">Design: Minimal — Images: Unsplash (placeholders) — Source: global news outlets.</div>
+        <div style="margin-top:8px"><a class="btn" href="#stories">Refresh stories</a></div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    // set today's date
+    const t = new Date();
+    document.getElementById('today').textContent = t.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric'});
+  </script>
+</body>
+</html>
